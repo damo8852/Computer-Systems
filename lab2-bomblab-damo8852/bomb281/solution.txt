@@ -1,0 +1,6 @@
+I am the mayor. I can do anything I want.
+0 1 1 2 3 5
+7 60
+216 4
+145789
+6 2 5 4 1 3 
